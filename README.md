@@ -19,3 +19,8 @@ Java exercises from the course "Java and Web (React) Programming", MSc in AI for
 
 - Java (Amazon Corretto)
 - IntelliJ IDEA
+## Git workflow
+
+- `main`: σταθερή έκδοση / stable version
+- `develop`: ανάπτυξη νέων ασκήσεων / development of new exercises
+- Tags: `v1.0` = ασκήσεις κεφαλαίων 1–6 / exercises of chapters 1–6
